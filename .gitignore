@@ -1,0 +1,52 @@
+# Environment and secrets (never commit)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+mnemonic.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Runtime outputs
+tx_log.json
+
+# Team-specific funding instructions
+transaction-details.md
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+.cache/
+tmp/
+temp/
+*.tmp
+
+# Keep example env tracked
+!.env.example

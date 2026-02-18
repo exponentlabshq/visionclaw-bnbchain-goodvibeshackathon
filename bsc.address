@@ -1,0 +1,32 @@
+{
+  "projectName": "VisionClaw DeFi",
+  "network": "BSC Mainnet",
+  "chainId": 56,
+  "contracts": [
+    {
+      "name": "PancakeSwap V3 SmartRouter",
+      "address": "0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
+      "explorerLink": "https://bscscan.com/address/0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
+      "description": "V3 swap router (exactInputSingle)"
+    },
+    {
+      "name": "QuoterV2",
+      "address": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997",
+      "explorerLink": "https://bscscan.com/address/0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997",
+      "description": "PancakeSwap V3 quote oracle"
+    },
+    {
+      "name": "WBNB",
+      "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "explorerLink": "https://bscscan.com/address/0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "description": "Wrapped BNB"
+    },
+    {
+      "name": "CAKE",
+      "address": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+      "explorerLink": "https://bscscan.com/address/0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+      "description": "PancakeSwap token"
+    }
+  ],
+  "notes": "Live swap TX: https://bscscan.com/tx/0xcff3c85883cd624e9b15c27a490c32ad2313a4f7ebfc21fb888a7b188a8d482f"
+}
